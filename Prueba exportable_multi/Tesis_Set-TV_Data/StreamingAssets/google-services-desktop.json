@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "312282731750",
+    "firebase_url": "https://fir-set-tv-utpl-default-rtdb.firebaseio.com",
+    "project_id": "fir-set-tv-utpl",
+    "storage_bucket": "fir-set-tv-utpl.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:312282731750:android:82a3e8fbf610566db65727",
+        "android_client_info": {
+          "package_name": "com.victor.setTvUTPL"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "312282731750-u8ltl8vk93kd8lf63ov23snbuaa6bpgu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQG4ks0oJD__0oq5d1c598CIwDHxoyJBI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "312282731750-u8ltl8vk93kd8lf63ov23snbuaa6bpgu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
